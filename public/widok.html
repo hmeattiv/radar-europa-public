@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Radar Europa • Publiczne źródła bezpieczeństwa</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f8;color:#11273e;font:15px/1.48 'Segoe UI',system-ui,sans-serif;--muted:#54687d;--line:#dde5ed;--ok:#00796b;--warn:#ad5506;--nav:#10283f}button,a,input,select{font:inherit}button,select{cursor:pointer}button,select,input{background:white;border:1px solid #d5dfe8;padding:9px 13px;border-radius:8px;color:inherit}button:hover,select:hover{border-color:#008b88}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #31b6de;outline-offset:2px}a{color:#006e7c;font-weight:600;text-underline-offset:3px}h1,h2,h3,p{margin:0}h1{font-size:clamp(25px,3vw,34px);letter-spacing:-1px;line-height:1.2}h2{font-size:18px;letter-spacing:-.3px}h3{font-size:15px}small,.muted{font-size:13px;color:var(--muted)}small{display:block;font-weight:400}.wrap{max-width:1460px;margin:auto;padding:0 4%}header{background:var(--nav);color:white}.row,.brand,nav,.legend,.side{display:flex;align-items:center;gap:12px}.row{justify-content:space-between;flex-wrap:wrap}.top{min-height:74px;padding-block:10px}.brand{font-weight:680;letter-spacing:-.6px;font-size:21px}.brand i{font-style:normal;color:#6be0cf}.tag{border:1px solid #446077;color:#bad2e6;font-size:10px;letter-spacing:1.6px;padding:3px 6px;border-radius:5px}nav button,.link{border:0;background:none;color:#c6d6e5;font-size:14px;font-weight:600}nav button:hover,nav button.active{background:#244159;color:#fff}.hero{padding-block:27px 19px}.hero p{margin-top:5px}.side{flex-wrap:wrap;gap:8px}.mainbtn{background:var(--nav);color:white;border-color:var(--nav)}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.card,.stat,dialog{border-radius:14px;border:1px solid var(--line);background:#fff;box-shadow:0 2px 3px #152c4b03}.stat{padding:16px 19px;text-align:left;position:relative}.stat strong{font-size:33px;font-weight:650;letter-spacing:-1px;line-height:1.35;display:block;font-variant-numeric:tabular-nums}.stat span{font-size:14px;font-weight:600}.stat.active{border-color:#1d8888;box-shadow:inset 0 0 0 1px #1d8888}.ok{color:var(--ok)}.warn{color:var(--warn)}.stat svg{position:absolute;top:17px;right:17px}.grid{display:grid;grid-template-columns:1fr 1.05fr;gap:16px;margin:16px 0}.card{padding:18px 21px;min-width:0}.legend{gap:16px;font-size:12px;color:var(--muted);margin:8px 0}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;background:#0b9886}.amber{background:#eea544}.chart{max-height:202px;overflow:auto}.bar{width:100%;display:grid;grid-template-columns:33% 1fr 26px;align-items:center;border:0;text-align:left;gap:8px;padding:6px 4px;font-size:14px}.bar:hover,.headline:hover,tr:hover td{background:#f1f8f8}.bar b{text-align:right}.bar span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.track{background:#edf1f5;display:flex;height:10px;border-radius:4px;overflow:hidden}.track i{display:block;background:#0b9886}.track i+i{background:#eea544}.link{color:#007177;padding:5px 0}.link:hover{text-decoration:underline}.headline{display:block;border:0;width:100%;text-align:left;padding:10px 0;border-radius:0;font-size:14px;font-weight:600}.headline+.headline{border-top:1px solid var(--line)}.headline span{display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}.headline small{font-size:12px;margin-bottom:3px}.filter{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0}.filter input{flex:1 1 270px;min-width:190px}.filter select,select{max-width:100%;font-size:14px}.filter select{max-width:200px}.pill,.chip{display:inline-flex;align-items:center;border-radius:6px;font-size:12px;line-height:1.4;padding:4px 8px;font-weight:600;white-space:nowrap}.pill.ok{background:#e2f5ef}.pill.warn{background:#fff1dc}.chip{background:#edf2f8;color:#445a73;margin:2px 4px 2px 0;white-space:normal;overflow-wrap:anywhere}.scroller{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px;text-align:left}th{font-size:12px;font-weight:600;color:var(--muted);background:#f3f6fa}th,td{padding:12px 10px}td{border-bottom:1px solid #e8edf2}td button{text-align:left}tr[data-key]{cursor:pointer}.num{font-variant-numeric:tabular-nums;white-space:nowrap}.summary{max-width:380px;color:#425870}.summary div{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.blank{padding:25px 0;color:var(--muted)}footer{padding:20px 0 36px}dialog{border:none;margin:auto 0 auto auto;height:100dvh;max-height:100dvh;width:min(575px,100%);max-width:100%;border-radius:16px 0 0 16px;padding:0;color:inherit;overflow:auto}dialog::backdrop{background:#081b32a6}.close{position:sticky;top:0;background:white;z-index:1;border-bottom:1px solid var(--line);padding:12px 24px}.detail{padding:24px;overflow-wrap:anywhere}.detail h2{font-size:25px;margin:10px 0 4px}.detail h3{margin:20px 0 4px}.detail p{color:#344d63}.detail a{display:block;margin:10px 0}.note{border-left:3px solid #d79a35;background:#fff8e9;padding:12px;margin:16px 0;font-size:14px}.panel{margin-top:16px}.page{margin-top:14px}.page button:disabled{opacity:.42;cursor:default}.right{color:#b4cadf;font-size:12px}.badge{display:inline-block;font-size:12px;margin-left:5px;background:#39607c;padding:1px 6px;border-radius:5px;color:white}#q{font-size:14px}#entry{scroll-margin:10px}.list{max-width:440px}.source{color:#006e7c}.hint{font-size:12px;color:#526b81}.watch{margin-block:12px;width:100%}.controls{margin-top:12px}.out{border:1px solid #ebd7b4;background:#fff8ed;padding:8px 12px;border-radius:8px}.count{font-size:13px;font-weight:400;margin-left:8px;color:var(--muted)}.mini{font-size:13px}.brand svg{flex-shrink:0}
+@media(max-width:980px){.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.right{display:none}.wrap{padding-inline:3%}nav{gap:2px}.card{padding:14px}.stat{padding:12px}.stat svg{display:none}}
+@media(max-width:640px){.stats{gap:8px}.stat span,.stat small,nav button{font-size:12px}.stat strong{font-size:26px}nav button{padding:9px}.hero{padding-block:18px 14px}.filter>*{flex:1 1 42%;min-width:0}.filter select{max-width:100%}.card{border-radius:10px}.top{justify-content:center}th,td{padding:9px 7px}.side button{font-size:13px}.bar{font-size:13px}.stat{padding:11px}.hero p{font-size:12px}.summary{min-width:210px}.headline span{white-space:normal}.scroller table{min-width:790px}}
+@media print{header,.side,.filter,.controls,.page,.grid .card:nth-child(2),footer{display:none}.grid{display:block}.scroller,.chart{overflow:visible;max-height:none}body{background:white}tr{break-inside:avoid}}
+body{font-size:16px}.stat{padding:12px 16px}.stat strong{font-size:27px}.hero{padding-block:20px 14px}.out{margin-bottom:10px;font-size:14px}.hero p,.mini,.muted,small{font-size:14px}.chip,.pill{font-size:13px}.top .badge{margin-left:7px}.filter select,select{appearance:none;padding-right:34px;background:linear-gradient(45deg,transparent 50%,#446077 50%) right 17px center/6px 6px no-repeat,linear-gradient(135deg,#446077 50%,transparent 50%) right 11px center/6px 6px no-repeat,#fff}
+.story,.rankLine{width:100%;display:grid;grid-template-columns:16% minmax(0,1fr) 15%;gap:16px;border:0;border-top:1px solid var(--line);border-radius:0;text-align:left;align-items:start;padding:17px 10px;overflow-wrap:anywhere}
+.story:hover,.rankLine:hover,.story:focus-visible{background:#f1f8f8;box-shadow:inset 3px 0 #008575}
+.story strong,.rankLine strong{display:block;font-size:17px;line-height:1.35;letter-spacing:-.2px}.story:hover strong{color:#006e70}.by b{font-size:14px;color:#007177}.by small,.labels small,.rankLine small{font-size:13px;margin-top:4px}.digest{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:15px;color:#40576e;margin-top:5px}.rankLine{grid-template-columns:20% 27% 1fr}.rankLine strong{color:var(--ok);font-size:20px}.rankTitle{padding:10px;background:#f2f6fa;margin-top:12px}.advice{background:#e8f7f4;padding:16px 18px;border-left:3px solid var(--ok);margin:18px 0;border-radius:0 10px 10px 0}.advice strong{color:#00685f}.advice p{margin:4px 0}.topicLine{margin-top:15px}.detail h2{line-height:1.24;margin-top:12px}.detail h3{font-size:17px}.detail p{line-height:1.6}.vuln{border-top:1px solid var(--line);padding:10px 0}.vuln b{color:#007177}.detail a{font-size:15px}dialog{width:min(650px,100%);height:100vh;height:100dvh}.detail{padding:24px 28px}.close{padding:12px 28px}.filter input{font-size:16px!important}
+@media(max-width:850px){.story,.rankLine{grid-template-columns:minmax(0,1fr);gap:7px;padding:14px 5px}.by,.labels{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.by small,.labels small{margin:0}.story strong{font-size:16px}.digest{-webkit-line-clamp:3}.filter select{flex:1;min-width:135px;max-width:100%}.filter input{flex-basis:100%}.detail,.close{padding:16px}.scroller table,.scroller tbody,.scroller tr,.scroller td{display:block;min-width:0;width:100%;max-width:none;overflow-wrap:anywhere}.scroller tr{border-top:1px solid var(--line);padding:10px 0}.scroller td{padding:3px;border:0}.scroller td::before{content:attr(data-label);font-size:12px;display:block;color:var(--muted)}.scroller thead{display:none}.scroller .link{font-size:16px}.top nav{display:grid;grid-template-columns:1fr 1fr;width:100%}.top nav button{font-size:14px}.hero .side{gap:4px}.hero .side button{padding:7px}.top{justify-content:center}.hero p{font-size:14px}.stats .stat small{display:none}.stat{padding:9px 12px}.detail h2{font-size:21px}.hero{gap:8px}.grid{grid-template-columns:minmax(0,1fr)}.count{display:inline-block}}
+.by small{font-variant-numeric:tabular-nums}.stat svg{display:none}.stat.active{background:#f6fffe}nav button[data-tab="1"]{order:-1}nav button[data-tab="2"]{order:1}
+/*DESIGN*/
+</style></head>
+<body><header><div class="wrap row top"><div class="brand"><svg width="37" height="37" viewBox="0 0 40 40" fill="none" stroke="#6be0cf" stroke-width="1.7" aria-hidden="true"><circle cx="20" cy="20" r="17"/><circle cx="20" cy="20" r="11" opacity=".55"/><path d="M20 20L33 8M20 20V3A17 17 0 0 1 33 8Z" fill="#6be0cf" fill-opacity=".25"/><circle cx="20" cy="20" r="2" fill="#6be0cf"/><circle cx="11" cy="25" r="2" fill="#6be0cf"/></svg><span>Radar <i>Europa</i></span><span class="tag">OSINT</span></div>
+<nav id="tabs"></nav><div class="right" id="stamp"></div></div></header>
+<main class="wrap"><div class="row hero"><div><h1 id="title"></h1><p id="subtitle" class="muted"></p></div><div class="side"><button id="watch">Obserwowane</button><button id="mark" class="mainbtn">Oznacz jako przejrzane</button></div></div>
+<div id="delta"></div><div id="stats" class="stats"></div>
+<section class="card panel" id="entry"><div id="topics"></div>
+<div class="filter"><input type="search" id="q" aria-label="Wyszukaj"><div class="side" id="filters" style="display:contents"></div></div><div id="applied"></div>
+<div class="results-bar"><div id="listTitle" role="status"></div><div id="activeFilters" class="active-filters"></div><button id="clear">Wyczyść wszystkie filtry</button></div>
+<div id="results" class="scroller"></div><div id="page" class="row page"></div></section>
+<div id="overview"></div><footer class="row muted"><span>Próba publicznych doniesień • Godziny według czasu polskiego • Brak danych nie oznacza braku ataków.</span><button class="link" id="method">Jak liczymy zdarzenia?</button></footer></main>
+<dialog id="dialog"><div class="row close"><strong id="kind"></strong><button id="closeDialog" aria-label="Zamknij">Zamknij ×</button></div><div id="detail" class="detail"></div></dialog>
+<script>
+const data=/*DATA*/null;
+const $=id=>document.getElementById(id),esc=v=>String(v??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+const norm=s=>String(s).toLowerCase().replaceAll('ł','l').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+const day=s=>s?s.slice(0,10).split('-').reverse().join('.'):'Brak daty';
+const clock=s=>s?new Date(s).toLocaleString('pl-PL',{timeZone:'Europe/Warsaw',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'}):'Brak daty';
+const get=k=>{try{return localStorage.getItem('radar-eu-'+k)||''}catch{return ''}};
+function save(k,v){try{localStorage.setItem('radar-eu-'+k,v)}catch{alert('Przeglądarka nie zapisała ustawienia. Będzie działało do zamknięcia strony.')}}
+const pill=(v,yes='Potwierdzony',no='Przypuszczalny')=>'<span class="pill '+(v?'ok':'warn')+'">'+esc(v?yes:no)+'</span>';
+const chip=t=>'<span class="chip">'+esc(t)+'</span>';
+const anchor=(url,t)=>/^https:\/\/[^/]/i.test(url)?'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(t)+'</a>':esc(t);
+/*READ*/
+const tags=r=>r.tags?topics(r):(r.cve||[]).map(x=>x[0]), matched=r=>tags(r).filter(t=>data.kev[t]);
+const dictionary=new WeakMap();
+function body(r){
+ if(!dictionary.has(r)){
+  const fields=r.tags?[r.title,r.source,r.tags,analysis(r),r.info?.rows]:r;
+  dictionary.set(r,norm(JSON.stringify(fields)+' '+matched(r).map(x=>JSON.stringify(data.kev[x])).join(' ')));
+ }
+ return dictionary.get(r)
+}
+let marker=get('mark'),watch=get('watch'),tab=1,group='country',f={},page=0,limit=15;
+const dims={country:'Kraje',sector:'Branże',city:'Miasta',type:'Rodzaje ataku',surface:'Powierzchnie ataku',actor:'Sprawcy i hipotezy'};
+const unknown='Nieustalone',val=(r,k)=>r[k]||unknown;
+const cards=data.cases.sort((a,b)=>b.published.localeCompare(a.published));
+const news=data.news, feeds=data.feeds;
+const linked=new Map(cards.flatMap(c=>c.sources.map(s=>[s.url,c.id])));
+const in24=r=>r.published&&Date.parse(data.at)-Date.parse(r.published)>=0&&Date.parse(data.at)-Date.parse(r.published)<86400000;
+const fresh=r=>!marker||r.changed>marker;
+const watched=r=>watch.split(',').map(norm).filter(Boolean).some(v=>body(r).includes(v));
+let readHistory=new Map();
+try {readHistory=new Map(JSON.parse(get('read-history')||'[]'))} catch {}
+const isRead=r=>readHistory.has(r.url);
+const newsList=(view=tab)=>news.filter(r=>view===4?isRead(r):!isRead(r));
+const series=()=>tab===3?ranked():tab===1||tab===4?newsList():[cards,news,feeds][tab];
+let currentPublication=null;
+function setRead(r,value){
+ if(value)readHistory.set(r.url,true);
+ else readHistory.delete(r.url);
+ try{localStorage.setItem('radar-eu-read-history',JSON.stringify([...readHistory]))}
+ catch{$('readFlag').textContent='Przeglądarka zapisała zmianę tylko na czas tej sesji.'}
+}
+function openNews(r){
+ currentPublication=r;
+ publication(r);
+ if(!isRead(r)){setRead(r,true);updateReadButton();}
+}
+function updateReadButton(){
+ const b=$('toggleRead');
+ if(b)b.textContent=isRead(currentPublication)?'Przywróć do publikacji':'Oznacz jako odczytaną';
+}
+$('dialog').addEventListener('close',()=>{
+ if(!currentPublication)return;
+ currentPublication=null;
+ render();
+ const active=$('results').querySelector('.story');
+ if(document.activeElement===document.body)(active||$('q')).focus({preventScroll:true});
+});
+function filtered(ignoreTopic=false){
+ const terms=norm($('q').value).split(' ').filter(Boolean);
+ const checks={confirmed:(r,v)=>String(r.confirmed)===v,kev:r=>matched(r).length>0,watch:watched,recent:in24,fresh,error:r=>!!r.error,category:(r,v)=>analysis(r).category===v,types:(r,v)=>r.breach.types.includes(v)};
+ const selected=Object.entries(f).filter(([k])=>!ignoreTopic||k!=='category');
+ return series().filter(r=>selected.every(([k,v])=>checks[k]?checks[k](r,v):val(r,k)===v)&&terms.every(t=>body(r).includes(t)));
+}
+function filterSummary(count,total,unit,quick){
+ const filters=Object.entries(f);
+ const query=$('q').value.trim();
+ const active=filters.length>0||!!query;
+ $('listTitle').innerHTML='<strong>'+count+'</strong> <span>z '+total+' '+unit+'</span>';
+ $('listTitle').setAttribute('aria-label',count+' z '+total+' '+unit);
+ const labels={...quick,confirmed:'Status',category:'Temat',source:'Źródło',country:'Kraj',city:'Miasto',sector:'Branża',type:'Rodzaj',actor:'Sprawca',surface:'Powierzchnia',types:'Rodzaj danych'};
+ $('activeFilters').innerHTML=filters.map(([k,v])=>{
+  const label=quick[k]||labels[k]+' · '+(k==='confirmed'?(v==='true'?'Potwierdzone':'Przypuszczalne'):v);
+  return '<button class="active-filter" data-remove-filter="'+esc(k)+'" aria-label="'+esc('Usuń filtr '+label)+'">'+esc(label)+' <span aria-hidden="true">×</span></button>';
+ }).join('')+(query?'<button class="active-filter" data-remove-filter="query" aria-label="Wyczyść wyszukiwanie">'+esc(query)+' <span aria-hidden="true">×</span></button>':'');
+ $('clear').hidden=!active;
+}
+function show(kind,html){$('kind').textContent=kind;$('detail').innerHTML=html;if(!$('dialog').open){if($('dialog').showModal)$('dialog').showModal();else $('dialog').setAttribute('open','')}$('dialog').scrollTop=0}
+function setTab(i,keep=false){tab=i;f={};page=0;if(!keep)$('q').value='';render()}
+function setF(k,v,toggle=true){if(!v||(toggle&&f[k]===v))delete f[k];else f[k]=v;page=0;render()}
+function pick(k,v){if(k==='all'){f={};$('q').value='';page=0;render()}else if(k==='watch'&&!watch){$('watch').click()}else setF(k,v)}
+function options(values,sel){return Object.entries(values).map(([v,n])=>'<option value="'+esc(v)+'" '+(sel===v?'selected':'')+'>'+esc(n)+'</option>').join('')}
+function select(k,name,values){return '<select aria-label="'+esc(name)+'" data-filter="'+k+'">'+options({'':name,...values},f[k]||'')+'</select>'}
+function stats(items){
+ return items.map(([name,n,label,k,v,cls=''])=>'<button class="stat '+((k==='all'&&!Object.keys(f).length&&!$('q').value)||f[k]===v?'active':'')+'" data-k="'+k+'" data-v="'+v+'"><span>'+name+'</span><strong class="'+cls+'">'+n+'</strong><small>'+label+'</small><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8095aa" stroke-width="1.7"><path d="M6 18L18 6M6 6h12v12"/></svg></button>').join('')
+}
+function graph(rows){
+ let counts=new Map();
+ for(let r of rows){let k=val(r,group);if(!counts.has(k))counts.set(k,[0,0]);counts.get(k)[r.confirmed?0:1]++}
+ let all=[...counts].sort((a,b)=>b[1][0]+b[1][1]-a[1][0]-a[1][1]),max=all.length?all[0][1].reduce((a,b)=>a+b):1;
+ return '<div class="grid"><section class="card"><div class="row"><h2>Rozkład zdarzeń</h2><select aria-label="Grupowanie" id="group">'+options(dims,group)+'</select></div><div class="legend"><span><i class="dot"></i>Potwierdzone</span><span><i class="dot amber"></i>Przypuszczalne</span></div><div class="chart">'+(all.map(([k,[a,b]])=>'<button class="bar" data-k="'+group+'" data-v="'+esc(k)+'" title="'+esc(k)+' • potwierdzone '+a+' • przypuszczalne '+b+'"><span>'+esc(k)+'</span><span class="track"><i style="width:'+100*a/max+'%"></i><i style="width:'+100*b/max+'%"></i></span><b>'+(a+b)+'</b></button>').join('')||'Brak wyników')+'</div></section><section class="card"><div class="row"><h2>Najnowsze z RSS</h2><button class="link" data-tab="1">Wszystkie</button></div><small>Wszystkie kanały • niezależnie od filtrów spraw</small>'+newsList(1).slice(0,3).map((r,i)=>'<button class="headline" data-news="'+news.indexOf(r)+'"><small>'+esc(r.source)+'　·　'+clock(r.published)+'</small><span>'+esc(r.title)+'</span></button>').join('')+'</section></div>'
+}
+
+function pulse(){
+ const dateKey=x=>new Date(x).toLocaleDateString('sv-SE',{timeZone:'Europe/Warsaw'});
+ const end=new Date(dateKey(data.at)+'T12:00Z').getTime();
+ const days=Array.from({length:7},(_,i)=>dateKey(end-(6-i)*86400000));
+ const counts=days.map(k=>news.filter(r=>r.published&&dateKey(r.published)===k).length);
+ const max=Math.max(1,...counts);
+ let chart=days.map((k,i)=>'<div style="width:13%;text-align:center"><b>'+counts[i]+'</b><div style="height:'+Math.max(1,Math.round(100*counts[i]/max))+'px;background:'+(i===6?'#008575':'#6486ad')+';border-radius:5px 5px 0 0;margin:4px auto;width:70%"></div><small>'+k.slice(8)+'.'+k.slice(5,7)+'</small></div>').join('');
+ let recent=news.filter(in24), topics=new Map();
+ for(let r of recent)for(let t of r.tags)topics.set(t,(topics.get(t)||0)+1);
+ let top=[...topics].sort((a,b)=>b[1]-a[1]).slice(0,5);
+ return '<div class="grid"><section class="card"><h2>Publikacje z 7 dni</h2><small>Wszystkie źródła RSS • ostatni dzień jeszcze trwa</small><div style="display:flex;align-items:end;justify-content:space-between;margin-top:16px">'+chart+'</div></section><section class="card"><h2>Wzmianki z ostatnich 24 h</h2><small>Kliknij frazę, aby zobaczyć pasujące publikacje</small><div style="margin-top:10px">'+(top.map(([t,n])=>'<button class="bar" data-topic="'+esc(t)+'"><span>'+esc(t)+'</span><span class="track"><i style="width:'+100*n/top[0][1]+'%"></i></span><b>'+n+'</b></button>').join('')||'<p class="blank">Brak rozpoznanych tagów w tym okresie.</p>')+'</div></section></div>'
+}
+function render(){
+ let rows=filtered(),n=rows.length,isNews=tab===1||tab===4,isArchive=tab===4,isFeed=tab===2,isRank=tab===3;
+ $('stamp').textContent=(online?'Serwer • ':'Kopia lokalna • ')+clock(data.at);
+ $('tabs').innerHTML=['Rejestr incydentów','Publikacje','Źródła','Wycieki · 90 dni','Odczytane'].map((t,i)=>'<button data-tab="'+i+'" class="'+(tab===i?'active':'')+'">'+t+'<span class="badge">'+seriesCount(i)+'</span></button>').join('');
+ $('title').textContent=['Incydenty w Europie','Przegląd publikacji','Stan źródeł','Największe ujawnione wycieki','Odczytane publikacje'][tab];
+ $('subtitle').textContent=['Karty po weryfikacji • Polska i Europa • sortowanie według ostatniej publikacji','Wybierz temat lub publikację. Podsumowanie otworzy się z boku.','W razie błędu zachowujemy ostatni poprawny odczyt.','Wybrane sprawy z Europy według daty komunikatu o skali z ostatnich 90 dni. Data ataku może być wcześniejsza. Liczby różnych grup mogą się pokrywać.','Historia w tej przeglądarce. Możesz przywrócić publikację do przeglądu.'][tab];
+ $('watch').hidden=isFeed;
+ $('mark').hidden=isFeed||isNews;
+ let changed=cards.filter(fresh);
+ let report=marker?'Od '+clock(marker)+'  ·  Nowe publikacje '+news.filter(r=>r.first_seen>marker).length+'  ·  Zmienione publikacje '+news.filter(r=>r.first_seen<=marker&&fresh(r)).length+'  ·  Zmiany kart '+changed.length:'';
+ $('delta').innerHTML=(report?'<p style="margin-bottom:14px" class="muted">'+esc(report)+'</p>':'')+(!isFeed&&feeds.some(x=>x.error)?'<p class="out">Nie wszystkie źródła odpowiadają. <button class="link" data-tab="2">Sprawdź źródła</button></p>':'');
+ $('stats').innerHTML=tab!==0?'':stats([
+ ['Wszystkie sprawy',cards.length,'Próba z '+new Set(cards.map(r=>r.country)).size+' krajów','all','1'],
+ ['Potwierdzone',cards.filter(r=>r.confirmed).length,'Atak potwierdzony','confirmed','true','ok'],
+ ['Przypuszczalne',cards.filter(r=>!r.confirmed).length,'Wymagają weryfikacji','confirmed','false','warn'],
+ ['Polska',cards.filter(r=>r.country==='Polska').length,'Oba statusy łącznie','country','Polska']]);
+ $('overview').innerHTML=tab===0?graph(rows):tab===1?pulse():'';
+ $('q').placeholder=['Szukaj sprawy, APT, CVE, techniki, skutku…','Szukaj w treści, np. 0x800f081f, VPN, CVE…','Nazwa źródła…','Szukaj firmy, kraju lub rodzaju danych…','Szukaj w odczytanych publikacjach…'][tab];
+ let fields=isFeed?{}:isRank?{country:'Kraj',types:'Rodzaj danych'}:isNews?{source:'Wszystkie źródła'}:{country:'Kraj',city:'Miasto',sector:'Branża',type:'Rodzaj',actor:'Sprawca',surface:'Powierzchnia'};
+ const controls=Object.entries(fields).map(([k,name])=>select(k,name,Object.fromEntries([...new Set(series().flatMap(r=>k==='types'?r.breach.types:val(r,k)))].sort((a,b)=>a.localeCompare(b,'pl')).map(x=>[x,x])))).join('')+(tab===0?select('confirmed','Status',{true:'Potwierdzone',false:'Przypuszczalne'}):'');
+ if($('filters').dataset.state!==controls){
+   const focused=document.activeElement?.dataset.filter;
+   $('filters').innerHTML=controls;$('filters').dataset.state=controls;
+   if(focused)$('filters').querySelector('[data-filter="'+focused+'"]')?.focus({preventScroll:true});
+ }
+ let keys={kev:'Luki z katalogu CISA KEV',watch:'Obserwowane frazy',recent:'Ostatnie 24 h',fresh:'Od ostatniego przeglądu'};
+ filterSummary(n,series().length,isNews?'publikacji':isRank?'wycieków':isFeed?'źródeł':'incydentów',keys);
+ $('applied').innerHTML=(isFeed?[]:[...(isRank?[]:['kev']),'watch',...(isNews?['recent']:[]),...(marker?['fresh']:[])]).map(k=>'<button class="mini '+(f[k]?'mainbtn':'')+'" style="margin:0 6px 10px 0" data-k="'+k+'" data-v="1">'+keys[k]+(f[k]?' ×':'')+'</button>').join('');
+ let headings=[['Publikacja','Podmiot / miejsce','Branża','Rodzaj / CVE','Skutek','Status ataku'],['Publikacja','Tytuł i źródło','Tagi automatyczne','Powiązanie'],['Kanał','Ostatnia próba','Ostatni sukces','Wpisy z odczytu','Status']][tab];
+ const topicsMarkup=isNews?topicOverview(filtered(true)):'';
+ if($('topics').dataset.state!==topicsMarkup){
+  $('topics').innerHTML=topicsMarkup;
+  $('topics').dataset.state=topicsMarkup;
+ }
+ let nr=Math.max(1,Math.ceil(n/limit));page=Math.min(page,nr-1);
+ const subset=rows.slice(limit*page,limit*(page+1));
+ $('results').innerHTML=n?isNews?readingList(subset):isRank?ranking(subset):'<table><thead><tr>'+headings.map(t=>'<th>'+t+'</th>').join('')+'</tr></thead><tbody>'+rows.slice(limit*page,limit*(page+1)).map(r=>{
+ if(isFeed)return '<tr><td>'+anchor(r.url,r.name)+'</td><td>'+clock(r.attempt)+'</td><td>'+clock(r.success)+'</td><td>'+r.count+'</td><td>'+pill(!r.error,'Pobrano','Błąd')+'<small>'+esc(r.error)+'</small></td></tr>';
+ let badge=marker&&fresh(r)?'<small class="ok">Od przeglądu</small>':'';
+ let common='<tr data-key="'+series().indexOf(r)+'"><td class="num">'+(isNews?clock(r.published):day(r.published))+badge+'</td><td class="list"><button class="link">'+esc(r.title||r.name)+'</button>';
+ return common+'<small>'+esc([r.city,r.country].filter(Boolean).join(' · '))+'</small></td><td>'+esc(r.sector)+'</td><td>'+esc(r.type)+'<small>'+esc(tags(r).join(' '))+'</small></td><td class="summary"><div>'+esc(r.effect)+'</div></td><td>'+pill(r.confirmed)+'</td></tr>'
+ }).join('')+'</tbody></table>':'<div class="blank">'+esc(isArchive&&!series().length?'Otwórz publikację, aby pojawiła się w historii.':isNews&&!series().length?'Wszystkie publikacje zostały przeczytane.':'Brak dopasowań. Zmień filtry lub wyszukaj w drugiej zakładce.')+'</div>';
+  $('results').querySelectorAll('tbody tr').forEach(tr=>Array.from(tr.cells).forEach((td,i)=>td.dataset.label=headings[i]));
+ $('page').innerHTML='<div>'+(isFeed||isRank?'':('<button class="link" id="switch">Szukaj też w '+(isNews?'kartach':'publikacjach')+'</button>'))+'</div><div class="side"><button id="prev" '+(page?'':'disabled')+'>←</button><small>'+ (page+1)+' / '+nr+'</small><button id="next" '+(page+1>=nr?'disabled':'')+'>→</button></div>';
+}
+const seriesCount=i=>i===3?ranked().length:i===1||i===4?newsList(i).length:[cards,news,feeds][i].length;
+function part(t,v){return '<h3>'+t+'</h3><p>'+esc(v||'Brak ustaleń w przywołanych źródłach.')+'</p>'}
+function enrichment(r){
+ return matched(r).map(k=>{let v=data.kev[k];return part('CISA KEV · '+esc(k),v.vendor+' · '+v.product+' · od '+day(v.added))}).join('')+(matched(r).length?'<div class="note">CISA odnotowała wykorzystanie luki w praktyce. Sam wpis w KEV nie wiąże jej z konkretną ofiarą.</div>':'')
+}
+function detail(r){
+ if(r.url)return openNews(r);
+ show('Karta sprawy • '+r.id,pill(r.confirmed)+'<h2>'+esc(r.name)+'</h2><p>'+esc([r.city,r.country,r.sector].filter(Boolean).join(' · '))+'</p>'+impactBlock(r)+part('Zdarzenie',r.when)+part('Co się stało',r.effect)+part('Rodzaj i obszar',r.type+' · '+r.surface)+part('Jak przebiegał atak',r.how)+part('Co umożliwiło lub pogłębiło skutki',r.why)+part('Sprawca i podstawa przypisania',r.actor?[r.actor,r.attribution].join(' · '):null)+part('Podatności',r.cve.map(x=>x.join(' · ')).join(', '))+enrichment(r)+(r.campaign?part('Powiązanie',r.campaign):'')+'<div class="note">'+esc(r.proof)+'</div><h3>Źródła i daty publikacji</h3>'+r.sources.map(s=>anchor(s.url,s.label+(s.date?' · '+day(s.date):''))).join(''))
+}
+$('q').oninput=()=>{page=0;render()};
+$('closeDialog').onclick=()=>$('dialog').close();
+$('clear').onclick=()=>pick('all');
+$('method').onclick=()=>show('Zasady oceny','<h2>Publikacja a incydent</h2>'+part('Zakres','Ręcznie opracowana próba europejskich spraw oraz osobna lista maksymalnie 2000 ostatnich publikacji RSS z całego świata. Liczniki na górze dotyczą całej zakładki. Licznik nad wynikami pokazuje dopasowane pozycje i liczbę wszystkich pozycji w bieżącej zakładce.')+part('Potwierdzony','Organizacja, organ państwowy lub zespół reagowania potwierdza atak albo nieuprawnione działanie. Udaremniona próba też może być potwierdzona.')+part('Przypuszczalny','Może istnieć potwierdzony incydent lub awaria, ale nie ma jeszcze dowodu ataku. Źródła przypisania i CVE oceniane są osobno.')+part('Jednostka','Jedna sprawa dotyczy jednego rozróżnialnego zdarzenia. Wiele artykułów może trafić na tę samą kartę. Data w rejestrze oznacza najnowszą datowaną publikację przypisaną do karty.')+part('Aktualizacja','Serwer pobiera RSS co 15 minut i katalog KEV co 6 godzin. Karty i zestawienie wycieków są opracowywane osobno. Podgląd pokazuje analizę AI, jeśli już powstała. W pozostałych przypadkach podaje dostępne streszczenie lub materiał wydawcy. Na dysku plik HTML jest kopią z chwili eksportu. Terminy i stan przeglądu zapisuje tylko ta przeglądarka.'));
+$('watch').onclick=()=>{show('Osobiste filtry','<h2>Obserwowane frazy</h2><p>Wpisz publiczne nazwy, np. VPN, APT28, Fortinet, ransomware. Wystarczy jedna zgodna fraza. Ustawienie zostaje w przeglądarce.</p><input class="watch" id="terms" aria-label="Frazy" maxlength="400"><button class="mainbtn" id="save">Zapisz i pokaż</button>');$('terms').value=watch;$('save').onclick=()=>{watch=$('terms').value.trim();save('watch',watch);$('dialog').close();f={};if(watch)f.watch='1';$('q').value='';page=0;render()}}
+$('mark').onclick=()=>{show('Przegląd','<h2>Zapamiętać czas odczytu?</h2><p>Dotyczy wszystkich spraw i publikacji, również ukrytych przez filtry. Nie zmienia statusu incydentów.</p><button id="yes" class="mainbtn controls">Zapamiętaj</button>');$('yes').onclick=()=>{marker=data.at;save('mark',marker);$('dialog').close();render()}}
+document.addEventListener('change',e=>{let el=e.target;if(el.id==='group'){group=el.value;render()}if(el.dataset.filter)setF(el.dataset.filter,el.value,false)});
+document.addEventListener('click',e=>{
+ let el=e.target.closest('button,[data-key]');if(!el)return;
+ let d=el.dataset,tr=el.closest('[data-key]');
+ if(d.tab!==undefined)setTab(+d.tab);
+ else if(d.topicFilter!==undefined){
+  setF('category',d.topicFilter,false);
+  [...$('topics').querySelectorAll('[data-topic-filter]')].find(b=>b.dataset.topicFilter===d.topicFilter)?.focus({preventScroll:true});
+ }
+ else if(d.removeFilter){
+  if(d.removeFilter==='query'){$('q').value='';page=0;render();$('q').focus();}
+  else {setF(d.removeFilter,'',false);$('q').focus({preventScroll:true});}
+ }
+ else if(d.k)pick(d.k,d.v);
+ else if(d.news!==undefined)detail(news[+d.news]);
+ else if(d.topic){f={recent:'1'};page=0;$('q').value=d.topic;render()}
+ else if(d.jumpSources!==undefined)$('publicationSources')?.focus();
+ else if(d.case)detail(cards.find(c=>c.id===d.case));
+ else if(el.id==='toggleRead'&&currentPublication){setRead(currentPublication,!isRead(currentPublication));updateReadButton();}
+ else if(tr)detail(series()[+tr.dataset.key]);
+ else if(el.id==='switch')setTab(tab===1||tab===4?0:1,true);
+ else if(['prev','next'].includes(el.id)){page+=el.id==='prev'?-1:1;render();$('entry').scrollIntoView()}
+});
+let online=false;
+const live=['http:','https:'].includes(location.protocol);
+render();
+async function updateLive(){
+ try{
+ const res=await fetch('/dane.json',{cache:'no-store',signal:AbortSignal.timeout(12000)});
+ if(!res.ok)throw Error();
+ const v=await res.json();online=true;
+ if(v.at!==data.at){
+  if($('dialog').open||document.activeElement?.matches('select'))return;
+  cards.splice(0,cards.length,...v.cases.sort((a,b)=>b.published.localeCompare(a.published)));
+  news.splice(0,news.length,...v.news);feeds.splice(0,feeds.length,...v.feeds);
+  Object.assign(data,{kev:v.kev,changes:v.changes,at:v.at});
+  linked.clear();cards.forEach(c=>c.sources.forEach(s=>linked.set(s.url,c.id)));
+  render()
+ }
+ $('stamp').textContent='Serwer • '+clock(data.at)
+ }catch{online=false;$('stamp').textContent='Kopia zapasowa • '+clock(data.at)}
+}
+if(live){updateLive();setInterval(updateLive,60000)}
+</script></body></html>

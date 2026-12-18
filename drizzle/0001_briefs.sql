@@ -1,0 +1,1 @@
+CREATE TABLE briefs (url TEXT PRIMARY KEY, digest TEXT NOT NULL, content TEXT NOT NULL);

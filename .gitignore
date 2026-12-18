@@ -1,0 +1,5 @@
+/.radar/
+/dist/
+.env*
+!.env.example
+*.log
