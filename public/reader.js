@@ -78,10 +78,15 @@ function topicOverview(rows){
 function readingList(rows){
  return rows.map(r=>{
   const a=analysis(r);
-  return '<button class="story" data-category="'+esc(a.category)+'" data-news="'+news.indexOf(r)+'">'+
+  const story='<button class="story" data-category="'+esc(a.category)+'" data-news="'+news.indexOf(r)+'">'+
     '<span class="by"><b>'+esc(r.source)+'</b><small>'+clock(r.published)+'</small></span>'+
     '<span class="storyText"><strong>'+esc(r.title)+'</strong><span class="digest">'+esc(a.summary||'Dostępny jest tylko tytuł publikacji.')+'</span></span>'+
     '<span class="labels">'+chip(a.category)+(matched(r).length?pill(true,'CISA KEV'):'')+'</span></button>';
+  if(tab!==1||isRead(r))return story;
+  return '<div class="story-slot">'+
+   '<label class="story-pick"><input type="checkbox" data-select-publication="'+esc(r.url)+'"'+
+   ' aria-label="'+esc('Zaznacz publikację „'+r.title+'”')+'"'+
+   (selectedPublications.has(r.url)?' checked':'')+'></label>'+story+'</div>';
  }).join('');
 }
 function analysisCard(r,a){

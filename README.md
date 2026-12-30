@@ -1,6 +1,6 @@
 # Radar Europa
 
-Lokalny dashboard publikacji o cyberbezpieczeństwie. Pobiera publiczne kanały RSS, pozwala filtrować publikacje i zapamiętuje odczytane pozycje w profilu przeglądarki. Moduł AI może przygotować polskie streszczenie, wniosek dla IT i porównać powiązane teksty. Panel pokazuje osobno wynik modelu i materiały wydawcy.
+Lokalny dashboard publikacji o cyberbezpieczeństwie. Pobiera publiczne kanały RSS, pozwala filtrować publikacje i zapamiętuje odczytane pozycje w profilu przeglądarki. Zaznacz artykuły w widoku „Publikacje” i kliknij „Przenieś do odczytanych”, aby przenieść całą grupę bez otwierania artykułów. Zaznaczenie działa między stronami listy. Moduł AI może przygotować polskie streszczenie, wniosek dla IT i porównać powiązane teksty. Panel pokazuje osobno wynik modelu i materiały wydawcy.
 
 ## Uruchomienie na Windows 11
 

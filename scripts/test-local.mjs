@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import {spawnSync} from "node:child_process";
+import {createContext,runInContext} from "node:vm";
 import {openDatabase} from "./database.mjs";
 import {completionRequest,generate,settings} from "./providers.mjs";
 import {normalizeAnalysis,choose} from "./analysis-request.mjs";
@@ -24,6 +25,49 @@ try{
   assert.equal(news.length,Object.keys(F).length);
   assert.ok(news[0].info.lead.includes("aktualizacji"));
   assert.equal(choose(news,2).length,2);
+  const html=await (await app.fetch(request("/"),{DB})).text();
+  const publications=Array.from({length:17},(_,index)=>({...news[0],url:"https://example.test/article/"+index}));
+  const pageScript=html.match(/<script>([\s\S]*?)<\/script>/)[1]
+    .replace(/^const data=.*;$/m,()=>`const data=${JSON.stringify({cases:[],news:publications,feeds:[],kev:{},at:new Date().toISOString()})};`);
+  const storage=new Map();
+  function profile(preferences=new Map()){
+    const elements=new Map();
+    const element=id=>{
+      if(!elements.has(id))elements.set(id,{dataset:{},events:{},value:"",
+        setAttribute(){},focus(){},querySelectorAll(){return []},
+        addEventListener(name,fn){this.events[name]=fn}});
+      return elements.get(id);
+    };
+    const vm=createContext({URL,location:{protocol:"file:"},
+      document:{getElementById:element,addEventListener(){}},
+      localStorage:{getItem:key=>preferences.get(key),setItem:(key,value)=>preferences.set(key,value)}});
+    runInContext(pageScript,vm);
+    return {element,run:code=>runInContext(code,vm)};
+  }
+  const {element,run}=profile(storage);
+  const select=(index,checked)=>element("results").events.change({target:{checked,
+    dataset:{selectPublication:publications[index].url}}});
+  assert.equal(element("readSelection").hidden,true);
+  assert.match(html,/<button[^>]+id="moveSelectedRead">Przenieś do odczytanych<\/button>/);
+  assert.equal((element("results").innerHTML.match(/type="checkbox"/g)||[]).length,15);
+  select(0,true);
+  assert.equal(element("readSelection").hidden,false);
+  assert.equal(run("currentPublication"),null);
+  assert.equal(run("newsList(4).length"),0);
+  select(0,false);
+  assert.equal(element("readSelection").hidden,true);
+  select(0,true);
+  run("page=1;render()");
+  select(15,true);
+  assert.equal(element("readSelectionCount").textContent,"Zaznaczono 2");
+  element("moveSelectedRead").onclick();
+  assert.equal(element("readSelection").hidden,true);
+  assert.equal(run("newsList(4).length"),2);
+  assert.equal(run("newsList(1).length"),15);
+  assert.equal(profile(storage).run("newsList(4).length"),2);
+  assert.equal(profile().run("newsList(4).length"),0);
+  run("setTab(4)");
+  assert.doesNotMatch(element("results").innerHTML,/type="checkbox"/);
   const fakeKey="placeholder-test";
   const openai=settings({RADAR_AI_PROVIDER:"openai",RADAR_API_KEY:fakeKey});
   const deepseek=settings({RADAR_AI_PROVIDER:"deepseek",RADAR_API_KEY:fakeKey});
